@@ -5,6 +5,7 @@ variable "instance_type" {
 
 variable "key_name" {
   type = string
+  description = "Write your key name, no .pem extension"
 }
 
 variable "num_of_instance" {
